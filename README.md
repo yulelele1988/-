@@ -14,7 +14,7 @@
 
 ### [打开经验页](https://jingying.space/#/experience)
 
-网站除了防捞经验，还有[工具箱](https://jingying.space/#/toolbox)（事前预防 / 事中防守 / 事后救济 / 特殊保护四类工具）、[我要维权](https://jingying.space/#/content/case-library)（案例库）、[社区](https://jingying.space/#/content/news) 和 [AI 顾问](https://jingying.space/#/chat)。这份 README 只讲防捞经验。
+网站除了防捞经验，还有[工具箱](https://jingying.space/#/toolbox)（事前预防 / 事中防守 / 事后救济 / 特殊保护四类工具）、[我要维权](https://jingying.space/#/content/case-library)、[社区](https://jingying.space/#/content/news) 和 [AI 顾问](https://jingying.space/#/chat)。这份 README 只讲防捞经验。
 
 每条经验长这样：
 
